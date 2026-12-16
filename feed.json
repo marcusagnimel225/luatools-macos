@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
-  "url": "https://github.com/marcusagnimel225/luatools-macos/releases/download/v0.2.0/LuaToolsMac-0.2.0.zip",
-  "notes": "Version 0.2.0 : réglages, liens luatools://, lancement depuis la bibliothèque, vérification des mises à jour.",
-  "signature": "bN0qRl0d8c6WAxmxBnT8A0vT77MjKa9KIzrFa/TSRlLVx7RqJW9Tre9HF/TtmtUIFXIShqPVTY4SWEBonZdrBQ=="
+  "version": "0.2.1",
+  "url": "https://github.com/marcusagnimel225/luatools-macos/releases/download/v0.2.1/LuaToolsMac-0.2.1.zip",
+  "notes": "Installation automatique depuis Réglages, vérification de signature, binaire universel.",
+  "signature": "XAZGmEEkD0w4BDSDcq7JjAUjrX/OKiAdV5sLIKNWPxnom3UZLggqbkiavuXWaUWr/yTcUAMDS9KnPmSXFzjNCw=="
 }
